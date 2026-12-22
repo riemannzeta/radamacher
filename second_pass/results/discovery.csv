@@ -1,0 +1,7 @@
+world,method,verdict,data_sets
+WORKER,first pass,relatedness -> helping,38
+WORKER,first pass,undirected,2
+WORKER,causal-learn,relatedness -> helping,38
+WORKER,causal-learn,undirected,2
+QUEEN,first pass,no link,40
+QUEEN,causal-learn,no link,40

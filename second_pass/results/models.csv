@@ -1,0 +1,13 @@
+world,relatedness,model,parameters,error_vs_guessing,rademacher
+WORKER,constant,ignores relatedness,1,0.0366,0.0024
+WORKER,constant,includes relatedness,2,0.0366,0.0024
+WORKER,constant,flexible (cubic),19,0.005,0.0108
+WORKER,varied,ignores relatedness,1,0.4395,0.0013
+WORKER,varied,includes relatedness,2,0.0373,0.0021
+WORKER,varied,flexible (cubic),19,0.0092,0.0201
+QUEEN,constant,ignores relatedness,1,0.0368,0.0019
+QUEEN,constant,includes relatedness,2,0.0368,0.0019
+QUEEN,constant,flexible (cubic),19,0.0061,0.0074
+QUEEN,varied,ignores relatedness,1,0.4677,0.0011
+QUEEN,varied,includes relatedness,2,0.1294,0.0021
+QUEEN,varied,flexible (cubic),19,0.0062,0.0278

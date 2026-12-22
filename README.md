@@ -1,5 +1,7 @@
 # **Rademacher Complexity Analysis of Temporal Causal Models**
 
+> **Update, December 2026.** The analysis described below cannot tell kin selection from group selection. Neither model predicts better than guessing the average, and the agent-based simulation in `abm_simulation.py` does not let helping evolve. [`second_pass/`](second_pass/) explains why and holds a simulation that can test the question. The original code and output are kept as published.
+
 This project implements a computational framework for comparing the Rademacher complexity and generalization performance of different temporal causal models in the context of eusocial evolution. It specifically tests whether detailed kinship tracking (kin selection) provides better predictive power than simpler group-level models (group selection). The project was developed to support an essay about [Radamacher Complexity and Models of Group Competition](https://www.google.com/search?q=https://www.symmetrybroken.com/group-selection/) published to the [Broken Symmetry](https://www.symmetrybroken.com/) blog.
 
 ## **Overview**
