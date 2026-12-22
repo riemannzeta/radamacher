@@ -1,0 +1,11 @@
+Published data, 500 runs
+  correlation of relatedness with eusociality: -0.81
+  the same without zero-relatedness rows: -0.50
+  rows with zero relatedness: 43.8%, mean eusociality 1.00
+
+6,000 fresh runs, last recorded generation
+  runs lasting all 30 generations: 1.4%
+  survivors: median 2, one 44%, three or fewer 84%
+
+Making every agent genetically identical, generation 5
+  change in eusociality: -0.001, standard error 0.002, 784 paired runs
